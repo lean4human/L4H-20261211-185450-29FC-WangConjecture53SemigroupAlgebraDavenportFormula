@@ -31,8 +31,8 @@
         "locator": "September 2025 preprint, version one. Section Five, Conjecture Five dot Three, page twenty-seven. The definitions are in Section Two, pages four through nine. The quotient-image notation is in Theorem Three dot One, page ten.",
         "path": "README.md",
         "prior_credit": "Guoqing Wang posed the conjecture in the 2025 preprint and proved the upper bound in Theorem Three dot Two. The cited TrureTuring Lean theorem refutes the equality with a six-element commutative semigroup over the rationals.",
-        "revision": "04327a35e8e02b3331063ef6ce62b1354f14d2b1",
-        "sha256": "da7fdfd50f5ce2667a15fdcac2491d0b988c5661b86de1a28712045fd50e23c1"
+        "revision": "ad94036f0190d533c7826af81f516d130d37e9bb",
+        "sha256": "849e6126a18069f1b85c41c67ef8da0b28c58f984ade9d613752d00e2d820649"
       },
       "state": "preparing",
       "target_digest": "f07e72de12b80230e02b8992beff2fef90462e74bff1c4357b92f367ff4ecff1"
