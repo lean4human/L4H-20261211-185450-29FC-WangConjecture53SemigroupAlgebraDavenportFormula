@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A finite nonempty carrier makes the indexed supremum a maximum. The Lean empty-carrier case gives zero on both sides, so the zero convention preserves the universal equality problem.",
+      "clause": "universal-equality",
+      "conclusion": "The equality equates the original invariant to the epsilon weighted relative term plus the translation term, with the two terms combined before taking the maximum.",
+      "definitions": "The global algebraic invariant is equated with a supremum over elements of the given carrier. The two local summands use the Green quotient and the translations of the Green class.",
+      "dependencies": "The statement uses the frozen definitions of admissibility, algebraic Davenport constant, Green congruence, local translations and epsilon, all expressed using Mathlib.",
+      "hypotheses": "Only the splitting field alternative and the prime characteristic with prime power exponent alternative enter the implication.",
+      "nonvacuity": "The proposition ranges over actual finite semigroups and fields. The fixed rational example qualifies through the splitting field alternative.",
+      "quantifiers": "The proposition universally quantifies a finite commutative semigroup and a field. For every such pair the conclusion is conditional on admissibility.",
+      "scope_and_credit": "Wang poses the full equality in Conjecture Five dot Three. Theorem Three dot Two proves the upper bound and the later Trureturing declaration negates this equality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A natural exponent of zero allows exponent one. Restricting the prime power to positive exponents would only remove pairs already covered by the splitting alternative.",
+      "clause": "field-hypotheses",
+      "conclusion": "Either alternative suffices to activate the same universal equality. The two alternatives share the semigroup, field and right hand side.",
+      "definitions": "Splitting is the specified cardinality of the roots of unity. The other alternative combines primality, field characteristic and equality of the semigroup exponent to the prime power.",
+      "dependencies": "The hypothesis uses the frozen splitting predicate, natural primality and field characteristic. The exponent is computed from the periods of the semigroup.",
+      "hypotheses": "The field hypotheses are a disjunction. Within the characteristic alternative both the characteristic and the exponent conditions are required.",
+      "nonvacuity": "For exponent one the element one is the only first root of unity in any field. This includes the rational field in the fixed counterexample.",
+      "quantifiers": "For each semigroup and field the second alternative existentially chooses a prime and a natural exponent. The same prime controls both characteristic and exponent.",
+      "scope_and_credit": "Wang records these field conditions in Theorem Three dot Two and Conjecture Five dot Three. The fixed counterexample enters the splitting field branch.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At a cyclic idempotent the multiples are constant and the period is one. The lcm over the empty carrier is one under the Lean convention.",
+      "clause": "period-exponent-splitting",
+      "conclusion": "The splitting test counts the roots of unity of degree equal to the semigroup exponent and requires the count to equal that exponent.",
+      "definitions": "Positive multiples start at one copy. The period is the least positive shift preserving all sufficiently late multiples, and the exponent is the least common multiple of all periods.",
+      "dependencies": "The target uses natural number infima for periods, a finite enumeration for the least common multiple and set cardinality for the roots.",
+      "hypotheses": "Finiteness ensures every cyclic subsemigroup reaches a repeating tail and contains a unique idempotent. Commutativity is available from the target carrier.",
+      "nonvacuity": "Every positive multiple orbit in a finite carrier is eventually periodic, so the least positive shift defining the period exists for each generator.",
+      "quantifiers": "Each generator has a sequence of positive multiples. Its period quantifies a threshold and all later indices, and the root count ranges over all elements of the given field.",
+      "scope_and_credit": "Wang gives the cyclic period and exponent on pages four and five and the root count on page nine. The equivalence of shifts follows from the repeating cycle after the first repeated multiple.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An empty list is assigned zero in the recursion. Including the empty length would leave the same supremum, which is zero when no positive length qualifies.",
+      "clause": "ordinary-algebra-invariant",
+      "conclusion": "The invariant is the supremum of the lengths of all qualifying lists in the extended natural numbers. This gives infinity exactly when the finite lengths are unbounded.",
+      "definitions": "The factor is the basis element at the list entry less the scalar times the basis element at its cyclic idempotent. Multiplication adds basis labels in the ordinary semigroup algebra.",
+      "dependencies": "The definition uses finitely supported monomials, the chosen cyclic idempotent, finite list recursion and the complete lattice of extended natural numbers.",
+      "hypotheses": "The factors use a field and the multiplication of the original semigroup. Each coefficient is required to be nonzero only at an occupied index.",
+      "nonvacuity": "Assignments are available over any field by taking every coefficient equal to one. The quantified nonzero condition therefore performs a genuine product test.",
+      "quantifiers": "A finite list is selected first. For that same list, every assignment of a nonzero field coefficient at each occupied position must yield a nonzero product.",
+      "scope_and_credit": "This is Wang's ordinary semigroup ring and Definition Two dot One on pages seven and eight, using the same empty carrier value as Remark Two dot Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The principal ideal always includes its generator. This preserves the paper's convention for semigroups whose carrier has no identity element.",
+      "clause": "green-quotient",
+      "conclusion": "The quotient projection sends the chosen element to the class used in the relative invariant. The class itself is used as the domain of the translations.",
+      "definitions": "The principal ideal contains the generator itself and every result of adding one element of the semigroup. Equality of these ideals defines Green equivalence.",
+      "dependencies": "The implementation uses ideal membership, the translation lemma for Green equivalence and the Mathlib additive congruence quotient.",
+      "hypotheses": "Commutativity and associativity allow translation of ideal membership and make equality of principal ideals a congruence for addition.",
+      "nonvacuity": "Each element belongs to its principal ideal and is Green equivalent to itself, so the class attached to any element of the carrier is inhabited.",
+      "quantifiers": "For each pair of generators the same carrier elements must belong to their principal ideals. Every element has an image in the quotient by that relation.",
+      "scope_and_credit": "Wang defines Green equivalence by principal ideals on page five. The canonical image notation used by the conjecture is fixed in Theorem Three dot One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty subsequence is proper in every nonempty list. The identity test permits its sum only when the quotient itself has an identity.",
+      "clause": "relative-invariant",
+      "conclusion": "The indexed invariant measures irreducible lengths at the image of the chosen element. It is zero at an identity because the empty subsequence gives that sum.",
+      "definitions": "A nonempty list sums by iterated addition. The empty list sums to an existing two-sided identity, and the invariant takes the supremum of irreducible lengths.",
+      "dependencies": "The two sum cases and the proper sublist test implement the sequence convention on the actual Green quotient used in the right hand side.",
+      "hypotheses": "The lists and their sublists use the quotient operation. Commutativity makes a list and its corresponding unordered sequence have the same sums for corresponding terms.",
+      "nonvacuity": "At a class other than an identity the list consisting of that class has the required sum, and its only proper sublist has no sum equal to the class.",
+      "quantifiers": "The lengths considered are those of lists summing to the specified class. Each strictly shorter sublist of such a list must fail to sum to that class.",
+      "scope_and_credit": "The sequence convention and Definition D are on pages eight and nine of Wang's paper. The relative invariant is used at the quotient image in the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If no inducing element preserves the class, the carrier of translations is empty and has invariant zero. Repeated representations of one function count once.",
+      "clause": "schutzenberger-translations",
+      "conclusion": "The algebraic Davenport invariant is evaluated on the translation carrier with its composition operation, over the same field as for the original carrier.",
+      "definitions": "A translation is a function from the class to itself with values given by adding its inducing element. Equal functions represent the same translation, and multiplication is composition.",
+      "dependencies": "The subtype of functions uses the Green class as domain and codomain, and its additive commutative semigroup instance implements composition.",
+      "hypotheses": "An inducing element belongs to the original carrier and sends every point of the class back into that same class. Associativity and commutativity pass to the composition operation.",
+      "nonvacuity": "When the original semigroup has an identity, it induces the identity translation on each class. Any class with a stabilizer has the translations given by its action.",
+      "quantifiers": "For each element and each translation function there exists a single element of the original semigroup that induces the function on the entire Green class.",
+      "scope_and_credit": "Wang defines the stabilizer and translations on pages five through seven. Remark Two dot Two assigns value zero to the invariant on an empty carrier.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An idempotent generates a trivial group. A cyclic group with more than one element also receives weight zero even when the generator is not itself idempotent.",
+      "clause": "epsilon-branches",
+      "conclusion": "The right hand side multiplies the relative quotient term by zero when the cyclic subsemigroup is a group and by one otherwise. The translation term is added in either case.",
+      "definitions": "The group test checks for a left identity and a right inverse inside the positive cyclic subsemigroup. The inherited operation is associative and commutative.",
+      "dependencies": "The cyclic group predicate and the conditional weight in the frozen target determine the multiplier applied to the relative invariant.",
+      "hypotheses": "All elements are positive multiples in the given semigroup. The cyclic subsemigroup is closed under addition, and commutativity supplies the other identity and inverse laws.",
+      "nonvacuity": "The test has both outcomes in finite commutative semigroups. The chosen target class in the fixed witness comes from a generator whose positive multiples do not form a group.",
+      "quantifiers": "For each generator the predicate asks whether there exists an identity in its positive cyclic subsemigroup such that every element of that subsemigroup has an inverse in it.",
+      "scope_and_credit": "The two cases are given in Wang's Conjecture Five dot Three and Theorem Three dot One. The cyclic group convention on page five supplies the underlying meaning.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two inducing elements may give one self-map. If the class has no stabilizer element, the definition gives an empty translation carrier of invariant zero.",
+      "clause": "schutzenberger-translations-zh",
+      "conclusion": "The last sentence applies the same algebraic Davenport definition to the resulting semigroup of self-maps acting by composition.",
+      "definitions": "The corrected Chinese sentence gives the same Green class as both domain and codomain. The following sentence identifies maps by equality as functions and uses composition.",
+      "dependencies": "The Lean function subtype has the Green class as both domain and codomain. Its witness condition records addition by a single element of the original carrier.",
+      "hypotheses": "The inducing element lies in the original semigroup and its translate of the entire class is contained in that class. This is the stabilizer condition from the paper.",
+      "nonvacuity": "An identity element of the original semigroup, when present, preserves each Green class and induces its identity map.",
+      "quantifiers": "The corrected Chinese sentence ranges over self-maps on the indicated Green class for which one inducing element of the original semigroup works at every point.",
+      "scope_and_credit": "Equation Four and the stabilizer definition in Section Two of Guoqing Wang’s preprint specify precisely the self-maps described by the corrected Chinese text.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7ff203bbd794ad2eb2f720dfe94e3d35635a01c94cbf8a30f4a40302a3692163",
+  "repository": "lean4human/L4H-20261211-185450-29FC-WangConjecture53SemigroupAlgebraDavenportFormula",
+  "reviewer_operation": "site-review-bIG52gBnBUlUDSKdn3qEPslvkzDTnrZG6Rp8dhXSmWA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Conjecture Five dot Three on page twenty-seven of Guoqing Wang’s September 2025 preprint asks whether the upper bound in Theorem Three dot Two is always attained. The audit covers quantification over finite commutative semigroups and fields, both admissibility alternatives, the ordinary semigroup algebra invariant, the Green quotient and relative invariant, the Schützenberger self-maps defined by Equation Four, and the cyclic group weight applied to the relative term. Both frozen languages express the same equality and the same hypotheses. Remark Five dot Four and Example Five dot Five compare the upper bound using principal ideal chains with the one using relative Davenport constants. Conjecture Three dot Twenty-six is a separate question on uniform boundedness in periodic semigroups. The fixed Trureturing theorem negates the universal equality of Conjecture Five dot Three.",
+  "source_digest": "849e6126a18069f1b85c41c67ef8da0b28c58f984ade9d613752d00e2d820649",
+  "target_id": "proposition"
+}
