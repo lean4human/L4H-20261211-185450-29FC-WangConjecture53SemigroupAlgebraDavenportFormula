@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-185450-29FC-WangConjecture53SemigroupAlgebraDavenportFormula",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $S$ be a finite commutative semigroup and $K$ a field. Suppose that $K$ is a splitting field of $S$, or that $\\operatorname{char}K=p$ for some prime $p$ and $\\exp(S)$ is a power of $p$. Does the following equality always hold?\n\n$$\nd(S,K)=\\max_{a\\in S}\\left\\{\\varepsilon_a D_{\\bar a}(S/\\mathcal H)+d\\bigl(\\Gamma(H_a),K\\bigr)\\right\\},\n\\qquad\n\\varepsilon_a=\n\\begin{cases}\n0 & \\text{if }\\langle a\\rangle\\text{ is a group},\\\\\n1 & \\text{otherwise}.\n\\end{cases}\n$$",
+          "title": "Guoqing Wang’s conjecture on the algebraic Davenport constant of finite semigroups",
+          "value": "The conjecture asks whether the upper bound from Theorem Three dot Two always gives the exact algebraic Davenport constant under the two field hypotheses."
+        },
+        "zh": {
+          "statement": "设 $S$ 为有限交换半群，$K$ 为域。假定 $K$ 是 $S$ 的分裂域，或者存在素数 $p$ 使得 $\\operatorname{char}K=p$ 且 $\\exp(S)$ 是 $p$ 的幂。下式是否总成立？\n\n$$\nd(S,K)=\\max_{a\\in S}\\left\\{\\varepsilon_a D_{\\bar a}(S/\\mathcal H)+d\\bigl(\\Gamma(H_a),K\\bigr)\\right\\},\n\\qquad\n\\varepsilon_a=\n\\begin{cases}\n0 & \\text{若 }\\langle a\\rangle\\text{ 是群},\\\\\n1 & \\text{在其余情形}.\n\\end{cases}\n$$",
+          "title": "Guoqing Wang 关于有限交换半群的代数达文波特常数的猜想",
+          "value": "该猜想问在两个域条件之一成立时，定理三点二中的上界是否总等于代数达文波特常数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Guoqing Wang"
+        ],
+        "locator": "September 2025 preprint, version one. Section Five, Conjecture Five dot Three, page twenty-seven. The definitions are in Section Two, pages four through nine. The quotient-image notation is in Theorem Three dot One, page ten.",
+        "path": "README.md",
+        "prior_credit": "Guoqing Wang posed the conjecture in the 2025 preprint and proved the upper bound in Theorem Three dot Two. The cited TrureTuring Lean theorem refutes the equality with a six-element commutative semigroup over the rationals.",
+        "revision": "04327a35e8e02b3331063ef6ce62b1354f14d2b1",
+        "sha256": "da7fdfd50f5ce2667a15fdcac2491d0b988c5661b86de1a28712045fd50e23c1"
+      },
+      "state": "preparing",
+      "target_digest": "f07e72de12b80230e02b8992beff2fef90462e74bff1c4357b92f367ff4ecff1"
+    }
+  }
 }
