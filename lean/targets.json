@@ -24,6 +24,30 @@
           "value": "该猜想问在两个域条件之一成立时，定理三点二中的上界是否总等于代数达文波特常数。"
         }
       },
+      "review": {
+        "boundary_cases": "An empty product convention can affect only length zero. The relative invariant honors any existing quotient identity. An empty translation carrier contributes zero, and a positive cyclic group sets the relative weight to zero.",
+        "correspondence": {
+          "conclusion": "The target equates the global invariant with the maximum of the sum of the weighted relative quotient invariant and local translation invariant.",
+          "correspondence": "The quotient index is the image of the element whose cyclic subsemigroup is tested for the weight. This same element indexes the class of which translations are taken.",
+          "definitions": "The target implements the cyclic idempotent, ordinary semigroup algebra product, algebraic Davenport constant, Green quotient, relative invariant and Schützenberger translations from Section Two.",
+          "hypotheses": "The first alternative counts roots of unity according to the semigroup exponent. The second requires a prime characteristic and an exponent that is a power of that prime.",
+          "reviewer": "site-review-bIG52gBnBUlUDSKdn3qEPslvkzDTnrZG6Rp8dhXSmWA",
+          "scope": "The target keeps both field regimes and the whole equality. This is the original conjecture of Guoqing Wang on page twenty-seven.",
+          "source_statement": "Conjecture Five dot Three on page twenty-seven asks for equality for all finite commutative semigroups and fields satisfying either stated alternative."
+        },
+        "dependencies": "The frozen target uses Mathlib and defines the corresponding invariants and quotient locally. The prior solution is supplied by the separate Trureturing declaration cited in the saved references.",
+        "domains": "The carrier of the finite commutative semigroup and the field are quantified independently. Coefficients are drawn independently from the nonzero elements of that field and lists may repeat entries.",
+        "evidence": {
+          "audit_sha256": "5e0e5083ca45ff56cf7b9bc8a56ce296d10b4867567eccc2161553c7eefcf8a6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7ff203bbd794ad2eb2f720dfe94e3d35635a01c94cbf8a30f4a40302a3692163"
+        },
+        "nonvacuity": "The splitting hypothesis admits the six-element rational example at the fixed Trureturing declaration. The field condition is satisfiable and the equality on that instance has different values on the two sides.",
+        "preparer": "site-publication-ad94036f0190d533c7826af81f516d130d37e9bb",
+        "reviewer": "site-review-bIG52gBnBUlUDSKdn3qEPslvkzDTnrZG6Rp8dhXSmWA",
+        "source_sha256": "849e6126a18069f1b85c41c67ef8da0b28c58f984ade9d613752d00e2d820649",
+        "target_digest": "f07e72de12b80230e02b8992beff2fef90462e74bff1c4357b92f367ff4ecff1"
+      },
       "source": {
         "authors": [
           "Guoqing Wang"
@@ -34,7 +58,7 @@
         "revision": "ad94036f0190d533c7826af81f516d130d37e9bb",
         "sha256": "849e6126a18069f1b85c41c67ef8da0b28c58f984ade9d613752d00e2d820649"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f07e72de12b80230e02b8992beff2fef90462e74bff1c4357b92f367ff4ecff1"
     }
   }
